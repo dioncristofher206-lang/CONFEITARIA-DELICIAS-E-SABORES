@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delícias e Sabores</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background:#fffaf7;
+      color:#333;
+    }
+
+    header {
+      background: linear-gradient(135deg,#f8d7da,#ffe5ec);
+      text-align:center;
+      padding:50px 20px;
+    }
+
+    header h1 {
+      font-size:2.8rem;
+      color:#b23a48;
+    }
+
+    nav {
+      display:flex;
+      justify-content:center;
+      gap:25px;
+      padding:15px;
+      background:#fff;
+      position:sticky;
+      top:0;
+      box-shadow:0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    nav a {
+      text-decoration:none;
+      color:#b23a48;
+      font-weight:600;
+    }
+
+    section {
+      max-width:1100px;
+      margin:auto;
+      padding:60px 20px;
+    }
+
+    h2 {
+      text-align:center;
+      margin-bottom:30px;
+      color:#b23a48;
+    }
+
+    .grid {
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:20px;
+    }
+
+    .card {
+      background:#fff;
+      padding:20px;
+      border-radius:15px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.08);
+      text-align:center;
+    }
+
+    .btn {
+      display:inline-block;
+      margin-top:15px;
+      padding:10px 15px;
+      background:#b23a48;
+      color:#fff;
+      border-radius:8px;
+      text-decoration:none;
+    }
+
+    footer {
+      text-align:center;
+      padding:20px;
+      background:#f8d7da;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Delícias e Sabores</h1>
+  <p>Confeitaria por Encomenda</p>
+</header>
+
+<nav>
+  <a href="#sobre">Sobre</a>
+  <a href="#cardapio">Cardápio</a>
+  <a href="#contato">Contato</a>
+</nav>
+
+<section id="sobre">
+  <h2>Sobre Nós</h2>
+  <p>
+    A Delícias e Sabores é uma confeitaria especializada em bolos e doces por encomenda, feita com muito carinho e dedicação.
+    Trabalhamos com ingredientes de alta qualidade para oferecer produtos deliciosos e lindos para suas comemorações.
+    Nosso objetivo é tornar cada momento especial ainda mais doce e inesquecível.
+  </p>
+</section>
+
+<section id="cardapio">
+  <h2>Cardápio Completo</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>🍰 Bolos</h3>
+      <p>Chocolate, Morango, Ninho, Maracujá, Prestígio, Abacaxi com Coco, Red Velvet, Cenoura</p>
+    </div>
+
+    <div class="card">
+      <h3>🍬 Docinhos</h3>
+      <p>Brigadeiro, Beijinho, Cajuzinho, Bicho de Pé, Olho de Sogra, Brigadeiro Gourmet</p>
+    </div>
+
+    <div class="card">
+      <h3>🥟 Salgados</h3>
+      <p>Coxinha, Kibe, Risoles, Bolinha de Queijo, Enroladinho, Esfiha, Empadinha</p>
+    </div>
+
+    <div class="card">
+      <h3>🎉 Kits Festa</h3>
+      <p>Kits completos com bolo + docinhos + salgados para festas e aniversários</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="contato">
+  <h2>Contato</h2>
+  <p><strong>Endereço:</strong> R. Fernandópolis, 111 - Itapecerica da Serra - SP</p>
+  <p><strong>Telefone:</strong> (11) 98126-6597</p>
+
+  <a class="btn" href="https://wa.me/5511981266597" target="_blank">Pedir no WhatsApp</a>
+</section>
+
+<footer>
+  <p>© 2026 Delícias e Sabores</p>
+</footer>
+
+</body>
+</html>
